@@ -1,0 +1,39 @@
+/* Le Camion qui Fume by Fat & Furious — styles minimaux de la carte
+   Convention BEM : bloc `pain`, modificateurs `garniture--*` (tout en minuscules). */
+
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 40rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  background: #fdf6ec;
+  color: #3b2f2f;
+}
+
+.pain {
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+  border: 2px solid #d9a45b;
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.garniture--classique {
+  border-style: dashed;
+}
+
+.garniture--signature {
+  border: 2px solid #b3261e;
+  background: #fdecea;
+}
+
+.diable {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: #b3261e;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
